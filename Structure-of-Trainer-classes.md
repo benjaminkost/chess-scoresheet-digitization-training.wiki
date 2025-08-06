@@ -24,7 +24,7 @@
 	- train
 	- save model (into file system or remote server)
 ## TransformerTrainer: Interface for Transformer models
-- Erbt von Trainer
+- inherits from Trainer
 - getter
 	- trainer
 	- trainingsargs
